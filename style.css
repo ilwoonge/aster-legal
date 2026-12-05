@@ -27,3 +27,5 @@ section p{margin-top:.55rem}
 footer{border-top:1px solid #d8dfda;padding:1rem 0 2rem}
 .skip{position:absolute;left:-9999px;background:white;padding:.4rem}
 .skip:focus{left:1rem;top:.2rem}
+
+.wordmark{display:inline-flex;align-items:center;gap:.48rem}.wordmark::before{content:"";width:1.55rem;height:1.55rem;background:url("aster-mark.png") center/contain no-repeat}
